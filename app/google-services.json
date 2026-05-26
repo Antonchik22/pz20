@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "603366852051",
+    "firebase_url": "https://pr20-f0478-default-rtdb.firebaseio.com",
+    "project_id": "pr20-f0478",
+    "storage_bucket": "pr20-f0478.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:603366852051:android:d87be10a2a10f8ee5f1b26",
+        "android_client_info": {
+          "package_name": "com.example.pz20"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmNFyQ3TNl4SG1s-glVwszZNL-bbDeJOs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
